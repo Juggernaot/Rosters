@@ -1,0 +1,90 @@
+@font-face {
+    font-family: cinzel;
+    src: url(fonts/Cinzel-VariableFont_wght.ttf);
+}
+
+.banner-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.banner-row {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 100%;
+}
+
+.retro-banner {
+  display: flex;
+  flex: 1;
+  height: 150px;
+  background-color: #000;
+  overflow: hidden;
+  border: 4px solid #333;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.retro-banner:hover {
+  transform: scale(1);
+  opacity: 0.85;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  display: contents;  /* add this */
+}
+
+.image-container {
+  flex: 3;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(140%) saturate(160%) brightness(85%);
+  
+}
+
+.text-side {
+  flex: .9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #1a0000 0%, #000000 100%);
+  
+  
+}
+
+h1 {
+  font-family: 'Graduate', serif;
+  color: #fff;
+  font-size: 2.2rem;
+  line-height: 0.9;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0px #333, 0 0 10px rgba(255,255,255,0.2);
+  margin: 0;
+}
+
+
+@media (max-width: 600px) {
+  .banner-row {
+    flex-direction: column;
+     gap: 0;
+  }
+
+  .retro-banner {
+    width: 100%;
+    height: 120px;
+  }
+
+  h1 {
+    font-size: 1rem;
+  }
+}
